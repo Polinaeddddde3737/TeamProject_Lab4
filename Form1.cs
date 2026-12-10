@@ -13,17 +13,18 @@ namespace TeamProject_Lab4
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            this.Text = "Командный проект — базовая версия";
+            this.Text = "Версия напарника: добавлено приветствие";
         }
 
         private void btnHello_Click(object sender, EventArgs e)
         {
-            // Заглушка для напарника
+            lblStatus.Text = "Привет от первого разработчика!";
+            MessageBox.Show("Модуль приветствия успешно работает!", "Сообщение");
         }
 
         private void btnTheme_Click(object sender, EventArgs e)
         {
-            // Заглушка для Полины
+            
         }
     }
 }
